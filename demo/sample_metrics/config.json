@@ -1,0 +1,13 @@
+{
+    "source": "synthetic",
+    "n_points": 1440,
+    "seed": 42,
+    "inject_anomalies": 8,
+    "metrics": ["cpu_usage", "memory_usage", "latency_p99", "error_rate"],
+    "zscore_threshold": 2.8,
+    "contamination": 0.05,
+    "enable_llm_detection": false,
+    "llm_provider": "anthropic",
+    "api_key": "",
+    "webhook_url": ""
+}

@@ -1,6 +1,6 @@
 # AnomalyForge — 多Agent协作异常检测流水线
 
-基于 Claude Code / DeepSeek API / MiMo 模型的多智能体时序异常检测流水线，实现数据采集→行为画像→异常检测→告警推送的全自动化闭环。
+基于 Claude Code / DeepSeek API / MiMo-v2.5的多智能体时序异常检测流水线，实现数据采集→行为画像→异常检测→告警推送的全自动化闭环。
 
 ## 架构
 
@@ -32,5 +32,5 @@ python -m src.main run ./demo/sample_metrics
 - Python 3.10+
 - pandas / numpy — 时序数据处理
 - scikit-learn — 统计异常检测
-- Claude Code / DeepSeek API / MiMo 模型 — LLM 驱动的智能分析
+- Claude Code / DeepSeek API / MiMo-v2.5 — LLM 驱动的智能分析
 - pydantic — 数据模型校验

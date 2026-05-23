@@ -97,7 +97,7 @@ class ProfilerAgent:
                 import anthropic
                 client = anthropic.Anthropic(api_key=api_key)
                 msg = client.messages.create(
-                    model="mimo-7b",
+                    model="mimo-v2.5",
                     max_tokens=512,
                     messages=[{"role": "user", "content": prompt}],
                 )
@@ -106,7 +106,7 @@ class ProfilerAgent:
                 import openai
                 client = openai.OpenAI(api_key=api_key)
                 resp = client.chat.completions.create(
-                    model="mimo-7b",
+                    model="mimo-v2.5",
                     messages=[{"role": "user", "content": prompt}],
                     max_tokens=512,
                 )

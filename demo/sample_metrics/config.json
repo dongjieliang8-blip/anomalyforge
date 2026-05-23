@@ -7,8 +7,9 @@
     "zscore_threshold": 2.8,
     "contamination": 0.05,
     "enable_llm_detection": true,
-    "api_provider": "claude",
-    "model": "mimo-7b",
+    "api_provider": "mimo",
+    "api_base": "https://token-plan-cn.xiaomimimo.com/anthropic",
+    "model": "mimo-v2.5",
     "api_key": "",
     "webhook_url": ""
 }

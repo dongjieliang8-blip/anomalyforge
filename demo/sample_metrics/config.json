@@ -6,8 +6,9 @@
     "metrics": ["cpu_usage", "memory_usage", "latency_p99", "error_rate"],
     "zscore_threshold": 2.8,
     "contamination": 0.05,
-    "enable_llm_detection": false,
-    "llm_provider": "anthropic",
+    "enable_llm_detection": true,
+    "api_provider": "claude",
+    "model": "mimo-7b",
     "api_key": "",
     "webhook_url": ""
 }

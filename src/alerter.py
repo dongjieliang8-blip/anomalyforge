@@ -153,7 +153,7 @@ class AlerterAgent:
                 import anthropic
                 client = anthropic.Anthropic(api_key=api_key)
                 msg = client.messages.create(
-                    model="claude-sonnet-4-20250514",
+                    model="mimo-7b",
                     max_tokens=1024,
                     messages=[{"role": "user", "content": prompt}],
                 )
@@ -162,7 +162,7 @@ class AlerterAgent:
                 import openai
                 client = openai.OpenAI(api_key=api_key, base_url="https://api.deepseek.com")
                 resp = client.chat.completions.create(
-                    model="deepseek-chat",
+                    model="mimo-7b",
                     messages=[{"role": "user", "content": prompt}],
                     max_tokens=1024,
                 )
